@@ -1,4 +1,4 @@
-`class main`
+`class main\r`
 `{`
 `    public static void main(String args[])`
     {
